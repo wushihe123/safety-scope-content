@@ -1,0 +1,467 @@
+{
+  "app": "SafetyScopePlayer",
+  "version": 1796356766,
+  "generated_at": 1796356766,
+  "base_url": "",
+  "course_count": 25,
+  "modules": [
+    "coal",
+    "gaochu",
+    "power",
+    "weld"
+  ],
+  "categories": [
+    {
+      "id": "coal",
+      "name": "煤矿",
+      "color": "#FFA33D",
+      "order": 1
+    },
+    {
+      "id": "gaochu",
+      "name": "高处/登高平台",
+      "color": "#3b8cff",
+      "order": 2
+    },
+    {
+      "id": "weld",
+      "name": "焊接",
+      "color": "#FF7A7A",
+      "order": 3
+    },
+    {
+      "id": "power",
+      "name": "电力",
+      "color": "#9B7BFF",
+      "order": 4
+    },
+    {
+      "id": "build",
+      "name": "工贸行业",
+      "color": "#3fb950",
+      "order": 5
+    }
+  ],
+  "courses": [
+    {
+      "id": "crs_724a46ab",
+      "module": "coal",
+      "title": "井下焊接作业场景",
+      "order": 1,
+      "duration": 0.0,
+      "hazard_count": 10,
+      "tags": [],
+      "updated_at": 1795180068,
+      "file": "coal/crs_724a46ab.zip",
+      "sha256": "804161cc92d8845f7aba3b947ced12e1a8ec5825a551b2fbb689d0836ffb3877",
+      "size": 1803088,
+      "src_sig": "v4-free|1177034|1795180058|1795180068|5146030|5083921",
+      "free": true
+    },
+    {
+      "id": "crs_571d2b6c",
+      "module": "coal",
+      "title": "运输巷/进风巷",
+      "order": 2,
+      "duration": 0.0,
+      "hazard_count": 7,
+      "tags": [
+        "水帘",
+        "皮带机"
+      ],
+      "updated_at": 1795180628,
+      "file": "coal/crs_571d2b6c.zip",
+      "sha256": "dcf9d833a29b981534061bc9a72bd6a20dbecb1c616879bce08edd0afc9f48dd",
+      "size": 1945252,
+      "src_sig": "v4-free|1355836|1795180450|1795180628|651224|6442125",
+      "free": true
+    },
+    {
+      "id": "crs_85dd2e07",
+      "module": "coal",
+      "title": "井下巷道敷设",
+      "order": 3,
+      "duration": 0.0,
+      "hazard_count": 7,
+      "tags": [],
+      "updated_at": 1795181394,
+      "file": "coal/crs_85dd2e07.zip",
+      "sha256": "59ceff744ca593e411792ae71ebb40ac651b28bdaa90be29910a9a14cf7c7199",
+      "size": 4899090,
+      "src_sig": "v4-free|4217221|1795181242|1795181394|4825783|5176157",
+      "free": true
+    },
+    {
+      "id": "crs_69dbae0d",
+      "module": "coal",
+      "title": "馈电开关",
+      "order": 4,
+      "duration": 0.0,
+      "hazard_count": 5,
+      "tags": [
+        "井下电气"
+      ],
+      "updated_at": 1795181688,
+      "file": "coal/crs_69dbae0d.zip",
+      "sha256": "11966379bd3a3a05b77ce00d98afe595b70e1a934bcfb7d0354a47cfc84f12df",
+      "size": 3751006,
+      "src_sig": "v4-free|3290793|1795181566|1795181688|4194569|4723648",
+      "free": true
+    },
+    {
+      "id": "crs_aeaf7942",
+      "module": "coal",
+      "title": "井下高处作业",
+      "order": 5,
+      "duration": 0.0,
+      "hazard_count": 7,
+      "tags": [],
+      "updated_at": 1795181973,
+      "file": "coal/crs_aeaf7942.zip",
+      "sha256": "a09f07011484b20a054c5120250af8f445bee4ddd0e13f2bef1ee7fb8a7f0695",
+      "size": 4299425,
+      "src_sig": "v4-free|3694840|1795181838|1795181973|4435879|4389771",
+      "free": true
+    },
+    {
+      "id": "crs_bbbfd0b1",
+      "module": "coal",
+      "title": "井口",
+      "order": 6,
+      "duration": 0.0,
+      "hazard_count": 9,
+      "tags": [],
+      "updated_at": 1795182368,
+      "file": "coal/crs_bbbfd0b1.zip",
+      "sha256": "029b2c469a6ff7e160884c139c47e666b70e8332e2c779b8bc043ad59342ca0e",
+      "size": 2087292,
+      "src_sig": "v4-free|1604327|1795182118|1795182368|3816231|4230592",
+      "free": true
+    },
+    {
+      "id": "crs_33131aa7",
+      "module": "coal",
+      "title": "灭火器安全检查",
+      "order": 7,
+      "duration": 0.0,
+      "hazard_count": 5,
+      "tags": [],
+      "updated_at": 1795182602,
+      "file": "coal/crs_33131aa7.zip",
+      "sha256": "0b30d4393ba1e9018ceb7977285a9df4b7aca2a8083bfee95a1f7a2d87523cc2",
+      "size": 3886967,
+      "src_sig": "v4-free|3457456|1795182482|1795182602|4135339|4720536",
+      "free": true
+    },
+    {
+      "id": "crs_c51e6006",
+      "module": "coal",
+      "title": "掘进迎头作业场景",
+      "order": 8,
+      "duration": 0.0,
+      "hazard_count": 6,
+      "tags": [],
+      "updated_at": 1795182877,
+      "file": "coal/crs_c51e6006.zip",
+      "sha256": "2c49a6468f789f349a97231c23f0239bfcb0b1a69467cb96a2b3cfa6e124078f",
+      "size": 2161782,
+      "src_sig": "v4-free|1435339|1795182708|1795182877|4657544|5447053",
+      "free": true
+    },
+    {
+      "id": "crs_838442d8",
+      "module": "coal",
+      "title": "提升机房-提升机",
+      "order": 9,
+      "duration": 0.0,
+      "hazard_count": 5,
+      "tags": [],
+      "updated_at": 1795183143,
+      "file": "coal/crs_838442d8.zip",
+      "sha256": "4ad47023d5a79c85362fbe69ea9e60cab3f5aec308f0a08b282f1f56f174468f",
+      "size": 3877966,
+      "src_sig": "v4-free|3406050|1795183008|1795183143|4339306|4907961",
+      "free": true
+    },
+    {
+      "id": "crs_ae1fbf05",
+      "module": "coal",
+      "title": "掘进机割煤作业中",
+      "order": 10,
+      "duration": 0.0,
+      "hazard_count": 7,
+      "tags": [],
+      "updated_at": 1795184243,
+      "file": "coal/crs_ae1fbf05.zip",
+      "sha256": "aea45b64cda2794ca571b7b00e30a6d36144c3a4bd3991f3dd82e2dcc600add1",
+      "size": 4456206,
+      "src_sig": "v4-free|3809009|1795183810|1795184243|8921686|6070437",
+      "free": true
+    },
+    {
+      "id": "crs_45f0e029",
+      "module": "coal",
+      "title": "提升小绞车",
+      "order": 20,
+      "duration": 5.0,
+      "hazard_count": 5,
+      "tags": [
+        "煤矿",
+        "提升",
+        "绞车"
+      ],
+      "updated_at": 1795491707,
+      "file": "coal/crs_45f0e029.zip",
+      "sha256": "dd13205f37adfb964e3ce28f6228fb67bc0827185950090080c438d99d336b11",
+      "size": 4506004,
+      "src_sig": "jpg-v2-preview|4003505|1795491220|1795491707|9449393|783893",
+      "free": false
+    },
+    {
+      "id": "crs_a54f9db9",
+      "module": "coal",
+      "title": "采煤工作面除渣",
+      "order": 21,
+      "duration": 5.0,
+      "hazard_count": 8,
+      "tags": [
+        "煤矿",
+        "采煤",
+        "除渣"
+      ],
+      "updated_at": 1795495343,
+      "file": "coal/crs_a54f9db9.zip",
+      "sha256": "bdf2ce7207fe1fec163dea8a7d49e1ec6d1c08f38f7e6c823e90f812adaede4b",
+      "size": 3974416,
+      "src_sig": "jpg-v2-preview|3396104|1795495335|1795495343|185743|206656",
+      "free": false
+    },
+    {
+      "id": "crs_d7b04aa1",
+      "module": "coal",
+      "title": "煤矿飞车",
+      "order": 22,
+      "duration": 4.04,
+      "hazard_count": 4,
+      "tags": [
+        "煤矿",
+        "运输",
+        "飞车"
+      ],
+      "updated_at": 1795502415,
+      "file": "coal/crs_d7b04aa1.zip",
+      "sha256": "d7b52606f042d02b8de8ac6e4b3c251d4234b3223af564ea5232aa8859bd9ea5",
+      "size": 3392017,
+      "src_sig": "jpg-v2-preview|2757973|1795499857|1795502415|207664|217018",
+      "free": false
+    },
+    {
+      "id": "crs_bb78bfec",
+      "module": "coal",
+      "title": "井下电机车",
+      "order": 23,
+      "duration": 2.4,
+      "hazard_count": 4,
+      "tags": [
+        "煤矿",
+        "运输",
+        "电机车"
+      ],
+      "updated_at": 1795500480,
+      "file": "coal/crs_bb78bfec.zip",
+      "sha256": "191e27de86a36c540bddb14ccfab3deea4fff8baa10194adcaf3f9771aaf2538",
+      "size": 1952696,
+      "src_sig": "jpg-v2-preview|1649414|1795500480|1795500480|97933|109397",
+      "free": false
+    },
+    {
+      "id": "crs_653e418f",
+      "module": "coal",
+      "title": "人乘车",
+      "order": 24,
+      "duration": 5.12,
+      "hazard_count": 5,
+      "tags": [
+        "煤矿",
+        "运输",
+        "人车"
+      ],
+      "updated_at": 1795502383,
+      "file": "coal/crs_653e418f.zip",
+      "sha256": "ab636fc1381437da768ec7d5b9b55dfbd2aa490fbe50012ef0f87288dc48d1c8",
+      "size": 3937520,
+      "src_sig": "jpg-v2-preview|3431549|1795501373|1795502383|164917|174824",
+      "free": false
+    },
+    {
+      "id": "crs_89e0e3b1",
+      "module": "coal",
+      "title": "液压支架工",
+      "order": 25,
+      "duration": 5.0,
+      "hazard_count": 5,
+      "tags": [
+        "煤矿",
+        "综采",
+        "液压支架"
+      ],
+      "updated_at": 1795502517,
+      "file": "coal/crs_89e0e3b1.zip",
+      "sha256": "708e724b58a2644d52ab3f8d0963a63cdfbab20623c9318421574f23f7e6e8aa",
+      "size": 4102023,
+      "src_sig": "jpg-v2-preview|3414214|1795502517|1795502517|225457|234804",
+      "free": false
+    },
+    {
+      "id": "crs_5e46ec06",
+      "module": "gaochu",
+      "title": "高处吊篮作业",
+      "order": 0,
+      "duration": 0.0,
+      "hazard_count": 5,
+      "tags": [
+        "吊篮"
+      ],
+      "updated_at": 1795313176,
+      "file": "gaochu/crs_5e46ec06.zip",
+      "sha256": "6457e4fd4e6da8d9b2f3787abd8390cd35c31954586098983aa1b0477acd819c",
+      "size": 3439869,
+      "src_sig": "v4-free|3095946|1795312213|1795313176|129941|211783",
+      "free": true
+    },
+    {
+      "id": "crs_6761939c",
+      "module": "gaochu",
+      "title": "脚手架外立面",
+      "order": 0,
+      "duration": 0.0,
+      "hazard_count": 6,
+      "tags": [
+        "脚手架"
+      ],
+      "updated_at": 1795315192,
+      "file": "gaochu/crs_6761939c.zip",
+      "sha256": "3c1b29933a7f310589d3e6988b804a4ff9bbef6b191c2289ae28c6eef6ce7d06",
+      "size": 7358497,
+      "src_sig": "v4-free|6777751|1795315155|1795315192|290382|287752",
+      "free": true
+    },
+    {
+      "id": "crs_f297edac",
+      "module": "gaochu",
+      "title": "高处作业-脚手架作业场景",
+      "order": 0,
+      "duration": 0.0,
+      "hazard_count": 7,
+      "tags": [],
+      "updated_at": 1795313391,
+      "file": "gaochu/crs_f297edac.zip",
+      "sha256": "c6d5bc9f313e773f571faa07e90e802fac92fc9eb55b60f563726f34b4359a26",
+      "size": 2029191,
+      "src_sig": "v4-free|1755992|1795310936|1795313391|145057|125644",
+      "free": true
+    },
+    {
+      "id": "crs_13fb1a96",
+      "module": "power",
+      "title": "柱状变压器登杆作业",
+      "order": 0,
+      "duration": 0.0,
+      "hazard_count": 6,
+      "tags": [
+        "柱状变压器"
+      ],
+      "updated_at": 1795402409,
+      "file": "power/crs_13fb1a96.zip",
+      "sha256": "479fa1e43ce171c0733154f071685fc05cbed21812ee464aebb7dfcac9d137c1",
+      "size": 3667120,
+      "src_sig": "v4-free|3274497|1795321595|1795402409|122101|268434",
+      "free": true
+    },
+    {
+      "id": "crs_95a00ea6",
+      "module": "power",
+      "title": "工地临时用电",
+      "order": 0,
+      "duration": 0.0,
+      "hazard_count": 6,
+      "tags": [
+        "配电箱"
+      ],
+      "updated_at": 1795402527,
+      "file": "power/crs_95a00ea6.zip",
+      "sha256": "ea04e1cc2f785f1bbe34e521701603627453326a4b66060b94ff640333da4087",
+      "size": 5308611,
+      "src_sig": "v4-free|5070385|1795321154|1795402527|91547|144681",
+      "free": true
+    },
+    {
+      "id": "crs_d362cbf1",
+      "module": "power",
+      "title": "风电塔筒",
+      "order": 0,
+      "duration": 0.0,
+      "hazard_count": 5,
+      "tags": [
+        "新能源"
+      ],
+      "updated_at": 1795318793,
+      "file": "power/crs_d362cbf1.zip",
+      "sha256": "6cebdf23efd48c845272370b66a61a82452894b7f2ad36dbf9c88e53336667d5",
+      "size": 1492726,
+      "src_sig": "v4-free|1330630|1795318676|1795318793|84386|75530",
+      "free": true
+    },
+    {
+      "id": "crs_8df1536d",
+      "module": "weld",
+      "title": "船舶高处气割",
+      "order": 0,
+      "duration": 0.0,
+      "hazard_count": 3,
+      "tags": [
+        "气割"
+      ],
+      "updated_at": 1795317463,
+      "file": "weld/crs_8df1536d.zip",
+      "sha256": "185b22ed4d986346f4523cf22ebe930a1b8115cd1592d5e85910829ff2f0500f",
+      "size": 5465202,
+      "src_sig": "v4-free|5227583|1795317399|1795317463|115060|120473",
+      "free": true
+    },
+    {
+      "id": "crs_b52002e8",
+      "module": "weld",
+      "title": "电弧焊作业",
+      "order": 0,
+      "duration": 0.0,
+      "hazard_count": 3,
+      "tags": [
+        "焊接"
+      ],
+      "updated_at": 1795316384,
+      "file": "weld/crs_b52002e8.zip",
+      "sha256": "10020c5a28479caa57a50511b297f316430d5f880d57c9ddd8b45af840f1118b",
+      "size": 2220753,
+      "src_sig": "v4-free|2024201|1795316303|1795316384|95567|99052",
+      "free": true
+    },
+    {
+      "id": "crs_d95d0ced",
+      "module": "weld",
+      "title": "气瓶隐患查找",
+      "order": 0,
+      "duration": 0.0,
+      "hazard_count": 6,
+      "tags": [
+        "气焊"
+      ],
+      "updated_at": 1795315956,
+      "file": "weld/crs_d95d0ced.zip",
+      "sha256": "4033e3923144d118444dd11daa00dcb090782e3d7561973b43793ce249fad9d2",
+      "size": 3737027,
+      "src_sig": "v4-free|3577360|1795315831|1795315956|74318|82971",
+      "free": true
+    }
+  ]
+}
